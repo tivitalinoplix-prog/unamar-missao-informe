@@ -1,0 +1,3 @@
+{
+  "install": "node -v && echo 'Site estatico pronto para preview e Cloud Run'"
+}
